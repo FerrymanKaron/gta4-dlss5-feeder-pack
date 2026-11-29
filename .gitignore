@@ -1,0 +1,16 @@
+# local state written by the installer
+backup/
+install-log.txt
+
+# logs users may drop in while reporting issues
+*.log
+*.dmp
+
+# OS noise
+Thumbs.db
+desktop.ini
+
+# keep payload's documentation, ignore binaries unless they were deliberately added
+# (uncomment the two lines below if you commit permitted binaries)
+# !payload/**/*.dll
+# !payload/**/*.asi
