@@ -1,0 +1,5 @@
+﻿# Files the installer hashes against manifest.csv are stored byte-exact, so a clone on any
+# platform produces the same SHA256 the manifest records. Without this, Git's text=auto
+# rewrites line endings on checkout and the hash check reports a false "different build".
+config/* -text
+manifest.csv text eol=crlf

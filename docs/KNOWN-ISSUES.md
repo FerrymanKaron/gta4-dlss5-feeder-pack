@@ -99,7 +99,15 @@ a reboot clears it. Consequence: no reinstalling `host64\` until then.
 ## 7. The in-game DLSS 5 panel cannot be used with dgVoodoo
 
 `Show the DLSS 5 panel in-game` composites through the game's swapchain and crashes under dgVoodoo.
-Use the cast key, or `host_window=1` temporarily, or edit `host64\ReShade.ini` by hand.
+The old workaround was the cast key or `host_window=1` — but the cast panel registers its own
+raw-input sink and swallows Alt+F4, which hangs the game under exclusive fullscreen.
+
+This pack now ships `host_window=2`: the host runs windowless, so there is nothing to cast and
+nothing to click. Tune through the files instead — `config/dlss5-feed.cfg` and
+`host64\ReShade.ini` (`[RenoDX.DLSS5]`).
+
+See [fixes/2026-11-29-host-window-cast-panel.md](fixes/2026-11-29-host-window-cast-panel.md) for
+the evidence, the rollback and the log lines that confirm a healthy windowless host.
 
 ## 8. Verified only at 2560×1440 on one GPU
 

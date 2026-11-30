@@ -90,6 +90,11 @@ documented in `docs/KNOWN-ISSUES.md`, with the evidence that exists and the evid
 They predate every mod in this pack and they are **not** caused by the shader stack. If you can
 fix one, that is the single most useful contribution you could make.
 
+One that *was* ours is already fixed: the feeder's cast panel used to hijack Alt+F4 and hang the
+game under exclusive fullscreen. The host now runs windowless (`host_window=2`), so there is no
+panel to click. See [docs/fixes/2026-11-29-host-window-cast-panel.md](docs/fixes/2026-11-29-host-window-cast-panel.md).
+Quit through the pause menu regardless — never Alt+F4 in this game.
+
 ## Credits
 
 Every mod here belongs to its author. See `CREDITS.md` for names, links and licence status, and

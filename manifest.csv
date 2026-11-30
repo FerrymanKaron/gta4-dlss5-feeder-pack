@@ -6,7 +6,7 @@ ReShade.ini,0,config,this pack,MIT,Y,Y
 ReShade2.ini,0,config,this pack,MIT,Y,Y
 ReshadePreset.ini,0,config,this pack,MIT,Y,Y
 dlss5-feed.addon32,189952,BFE24218BE719CF5B91D829283953432907922333280931B755D83AC793FD8B2,DLSS 5 Feeder 1.17.0,not stated by author,N,Y
-dlss5-feed.cfg,0,config,this pack,MIT,Y,Y
+dlss5-feed.cfg,417,2AD0762F34D3361397F5DE5600F98A5254202779EA9EC76D057561D8E973B823,this pack,MIT,Y,Y
 host64\dlss5-feed-host64.exe,169472,C835754277A0590780D846443F314A83A30E2D2815EE0B2F7C18F1A24F252936,DLSS 5 Feeder 1.17.0,not stated by author,N,Y
 host64\ReShade.ini,0,config,this pack,MIT,Y,N
 reshade-shaders\Shaders\DLSS5_Feed.fx,52600,C4BA1610DF8E1593FAA7C203D6D0517058D3A8ECF2DFDA18CA67849844391456,DLSS 5 Feeder 1.17.0,as the Feeder,N,Y

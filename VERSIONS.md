@@ -56,6 +56,23 @@ feature ready: 2560x1440 DLAA flags=74
 | Liberty Loadout | 0.21.0 | `plugins\LibertyLoadout.asi` | 3,261,952 | `A8AAFE9398648768CA3B5D18854336F0ACF2093D256BB5BCA8DF3D03061B2885` |
 | Liberty Loadout config | 0.21.0 | `plugins\LibertyLoadout.ini` | 22,626 | `B6CC53F6871EB16EF2D11F46420513CCC9E278D9EB47E859715976979BDDF0AB` |
 
+## Pack configuration
+
+Files this pack authors itself, pinned so `installer/Verify-Pack.ps1` can tell a current install
+from an older one.
+
+| File | Bytes | SHA256 | Notes |
+|---|---|---|---|
+| `dlss5-feed.cfg` | 417 | `2AD0762F34D3361397F5DE5600F98A5254202779EA9EC76D057561D8E973B823` | ships `host_window=2` |
+
+`host_window=2` is the 2026-11-29 fix for the cast panel that registered a raw-input sink, swallowed
+Alt+F4 and hung the game under exclusive fullscreen with dgVoodoo. The host now runs windowless, so
+there is no panel to cast. Rollback, evidence and the healthy log lines:
+[`docs/fixes/2026-11-29-host-window-cast-panel.md`](docs/fixes/2026-11-29-host-window-cast-panel.md).
+
+`config/*` is stored byte-exact in Git (`.gitattributes`) so this hash survives a clone on any
+platform. A mismatch here means the file was edited locally, not that the download is corrupt.
+
 ## Measured behaviour
 
 Numbers from the verified session, for anyone comparing:
